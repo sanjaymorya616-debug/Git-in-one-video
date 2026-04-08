@@ -1,2 +1,5 @@
 /mylogs.log
 *.log
+ignore/
+
+
